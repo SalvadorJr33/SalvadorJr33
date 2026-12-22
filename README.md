@@ -45,7 +45,7 @@ Os projetos são mantidos no tempo livre. Há duas formas de ajudar:
 
 | Forma | Dados |
 |-------|-------|
-| ☕ Buy Me a Coffee | Em breve |
+| ☕ Buy Me a Coffee | buymeacoffee.com/matheussalvador |
 | 💸 Pix (chave aleatória) | `62111235-d9d8-4f3f-9456-41cfaaa93b0a` — Banco Inter |
 
 Obrigado por apoiar! 💙
